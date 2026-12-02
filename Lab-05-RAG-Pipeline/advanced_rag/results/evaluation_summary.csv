@@ -1,0 +1,5 @@
+method,recall_at_5,mrr_at_5,avg_retrieval_seconds,avg_total_seconds,answer_accuracy,answers_graded
+vector,1,0.833,0.659,34.6,0.75,12-Dec
+vector_rerank,1,1,1.086,30.368,0.833,12-Dec
+hybrid,1,0.833,0.33,25.225,0.833,12-Dec
+hybrid_rerank,1,1,0.942,20.057,0.667,12-Dec

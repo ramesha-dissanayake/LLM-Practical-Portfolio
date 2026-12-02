@@ -1,0 +1,266 @@
+id,category,method,question,answerable,reference_answer,relevant_pages,retrieved_pages,recall_at_5,mrr_at_5,retrieval_seconds,generation_seconds,total_seconds,generated_answer,answer_correct,notes
+Q01,exact_module_code,vector,What is CS302.3 in the Computer Science degree?,TRUE,"CS302.3 is Cryptography, a Year 3 elective worth 3 credits in the BSc (Honours) in Computer Science.",13,"16, 7, 13, 10, 12",1,0.333,5.42,76.58,82,"According to the retrieved documents, CS302.3 is listed as a Core module in the Computer Science degree.
+
+[Source 1], [Source 2], and [Source 4] all confirm that CS302.3 is a Core module.
+
+[Source 1]: CS302.3 is listed as a Core module with a credit value of 3.
+
+[Source 2]: CS302.3 is listed as a Core module with a credit value of 3.
+
+[Source 4]: CS302.3 is listed as a Core module with a credit value of 3.
+
+All sources agree that CS302.3 is a Core module in the Computer Science degree, but the exact module name is not specified in the retrieved documents.",0,AI-assisted provisional review: Incorrectly calls CS302.3 Core and omits Cryptography.
+Q01,exact_module_code,vector_rerank,What is CS302.3 in the Computer Science degree?,TRUE,"CS302.3 is Cryptography, a Year 3 elective worth 3 credits in the BSc (Honours) in Computer Science.",13,"13, 7, 10, 16, 10",1,1,1.651,44.706,46.357,"According to the retrieved documents, CS302.3 is listed as an elective module in the Computer Science degree.
+
+[Source 1], [Source 2], and [Source 4] all confirm that CS302.3 is a module in the Computer Science degree, but [Source 2] and [Source 4] do not provide any additional information about the module.
+
+[Source 3] also lists CS302.3 as a module, but it is listed as an elective with a credit value of 3.
+
+It appears that CS302.3 is related to Cryptography, as mentioned in [Source 1], [Source 2], and [Source 4].",1,"AI-assisted provisional review: Identifies Cryptography, elective, and 3 credits; wording is hedged and citations are questionable; Year 3 not stated (not explicitly asked)."
+Q01,exact_module_code,hybrid,What is CS302.3 in the Computer Science degree?,TRUE,"CS302.3 is Cryptography, a Year 3 elective worth 3 credits in the BSc (Honours) in Computer Science.",13,"12, 16, 13, 3, 7",1,0.333,0.409,36.07,36.479,"According to [Source 1] and [Source 3], CS302.3 is listed as a Core module in the Computer Science degree, with a credit value of 3.
+
+In [Source 1], CS302.3 is listed as ""Cryptography"".
+
+In [Source 3], CS302.3 is also listed as ""Cryptography"", with the same credit value of 3.
+
+Therefore, the answer is that CS302.3 is a Core module in the Computer Science degree, with a credit value of 3, and its content is ""Cryptography"".",0,AI-assisted provisional review: Identifies Cryptography but incorrectly calls the Computer Science module Core.
+Q01,exact_module_code,hybrid_rerank,What is CS302.3 in the Computer Science degree?,TRUE,"CS302.3 is Cryptography, a Year 3 elective worth 3 credits in the BSc (Honours) in Computer Science.",13,"13, 7, 10, 16, 10",1,1,0.836,13.755,14.591,"According to [Source 1], [Source 2], and [Source 4], CS302.3 is listed as:
+
+* ""Cryptography"" (Source 1, Page 13)
+* ""Cryptography"" (Source 2, Page 7)
+* ""Cryptography"" (Source 4, Page 16)
+
+All three sources list CS302.3 as ""Cryptography"" with a credit value of 3.",1,"AI-assisted provisional review: Correctly identifies CS302.3 as Cryptography, 3 credits; omits elective and Year 3 details from the richer reference answer. The question mainly asks for module identity."
+Q02,exact_module_code,vector,What is CN204.3 in the Computer Networks degree?,TRUE,"CN204.3 is Network Security, a Year 2 core module worth 3 credits in the BSc (Honours) in Computer Networks.",16,"16, 15, 13, 16, 7",1,1,0.234,30.368,30.602,"According to [Source 2], Document: COMPUTING AWARD HANDBOOK_MOHE (2).pdf, Page: 15, CN204.3 is listed as ""Network Security"" under the Core section.
+
+Additionally, [Source 4], Document: COMPUTING AWARD HANDBOOK_MOHE (2).pdf, Page: 16, also lists CN204.3 as ""Network Security"" under the Core section for the Year 02 program.
+
+There is no conflicting information found in the retrieved documents.",1,"AI-assisted provisional review: Correctly identifies CN204.3 as Network Security, a Year 2 Core module; credit value omitted, but not explicitly requested."
+Q02,exact_module_code,vector_rerank,What is CN204.3 in the Computer Networks degree?,TRUE,"CN204.3 is Network Security, a Year 2 core module worth 3 credits in the BSc (Honours) in Computer Networks.",16,"16, 16, 15, 7, 13",1,1,0.613,31.175,31.788,"According to [Source 1] and [Source 4], CN204.3 is listed as ""Network Security"" with a credit value of 3 and a type of ""Core"".
+
+Additionally, [Source 4] also lists CN204.3 as an elective course, but this information is not present in [Source 1].",0,AI-assisted provisional review: Identifies Network Security and Core but falsely adds that another source lists this module as Elective.
+Q02,exact_module_code,hybrid,What is CN204.3 in the Computer Networks degree?,TRUE,"CN204.3 is Network Security, a Year 2 core module worth 3 credits in the BSc (Honours) in Computer Networks.",16,"15, 16, 15, 16, 3",1,0.5,0.268,25.832,26.1,"According to [Source 2], CN204.3 is a module in the Computer Networks degree, and it is listed as a Core module with a credit value of 3. The module name is ""Network Security"".",1,"AI-assisted provisional review: Correct module name, Core classification, and 3 credits; Year 2 not stated (not explicitly asked)."
+Q02,exact_module_code,hybrid_rerank,What is CN204.3 in the Computer Networks degree?,TRUE,"CN204.3 is Network Security, a Year 2 core module worth 3 credits in the BSc (Honours) in Computer Networks.",16,"16, 16, 15, 7, 13",1,1,0.965,11.56,12.525,"According to [Source 1] and [Source 4], CN204.3 is Network Security.
+
+[Source 1] lists CN204.3 as a Core module with a credit value of 3.
+
+[Source 4] lists CN204.3 as an Elective module with a credit value of 3, but it is also listed as a Core module in [Source 1].",0,AI-assisted provisional review: Gives the correct module name but falsely claims a Core/Elective contradiction.
+Q03,exact_module_code,vector,What is MM 1029 in the Multimedia degree?,TRUE,"MM 1029 is Dissertation, a Year 3 core module worth 5 credits in the BSc in Multimedia.",19,"19, 18, 18, 19, 4",1,1,0.165,36.355,36.52,"According to [Source 1], Module Code MM 1029 is listed as ""Dissertation"" with a credit value of 5 and a type of ""Core"".
+
+Additionally, [Source 2] mentions that the third year of the program includes a compulsory industry training, and [Source 3] states that further learning includes an individual project from initiation to execution.
+
+It appears that MM 1029 is indeed the ""Dissertation"" module, which is a core component of the program, as it is listed as a core module in both [Source 1] and [Source 2].",1,"AI-assisted provisional review: Correctly identifies MM 1029 as Dissertation, 5 credits, Core."
+Q03,exact_module_code,vector_rerank,What is MM 1029 in the Multimedia degree?,TRUE,"MM 1029 is Dissertation, a Year 3 core module worth 5 credits in the BSc in Multimedia.",19,"19, 19, 18, 18, 4",1,1,1.169,29.822,30.991,"According to [Source 1], MM 1029 is listed as ""Dissertation"" with a credit value of 5 and a type of ""Core"".
+
+Additionally, [Source 3] mentions that in the third year, students get to learn about ""the diverse subject domains and conduct an individual project from initiation to execution"", which includes the dissertation component.
+
+Therefore, it can be inferred that MM 1029 is indeed the dissertation component of the Multimedia degree, with a credit value of 5 and a type of ""Core"".",1,"AI-assisted provisional review: Correctly identifies MM 1029 as Dissertation, 5 credits, Core."
+Q03,exact_module_code,hybrid,What is MM 1029 in the Multimedia degree?,TRUE,"MM 1029 is Dissertation, a Year 3 core module worth 5 credits in the BSc in Multimedia.",19,"19, 18, 19, 18, 3",1,1,0.176,38.88,39.056,"According to [Source 1], MM 1029 is listed as ""Dissertation"" with a credit value of 5 and a type of ""Core"".
+
+Additionally, [Source 2] mentions that the third year of the program includes a compulsory industry training, and [Source 4] mentions that students get to learn about the diverse subject domains and conduct an individual project from initiation to execution.
+
+However, [Source 3] does not explicitly mention MM 1029, but it does list MM 1010 as ""Animation Studies"" with a credit value of 3 and a type of ""Core"", and MM 1011 as ""Digital Imaging"" with a credit value of 3 and a type of ""Core"".
+
+It appears that there is some discrepancy in the information provided by the sources. While [Source 1] and [Source 2] both list MM 1029 as ""Dissertation"", [Source 3] does not mention it.",1,"AI-assisted provisional review: Correct main answer: Dissertation, 5 credits, Core. Adds a misleading discrepancy about unrelated chunks."
+Q03,exact_module_code,hybrid_rerank,What is MM 1029 in the Multimedia degree?,TRUE,"MM 1029 is Dissertation, a Year 3 core module worth 5 credits in the BSc in Multimedia.",19,"19, 19, 18, 18, 4",1,1,1.356,18.555,19.911,"According to [Source 1], MM 1029 is listed as ""Dissertation"" with a credit value of 5 and a type of ""Core"".
+
+Additionally, [Source 3] mentions that in the third year, students get to learn about ""the diverse subject domains and conduct an individual project from initiation to execution"", which includes the dissertation component.
+
+Therefore, it can be inferred that MM 1029 is indeed the dissertation component of the Multimedia degree, with a focus on individual project work and a credit value of 5.",1,"AI-assisted provisional review: Correctly identifies Dissertation, 5 credits, Core; unnecessary inference about project content."
+Q04,paraphrased,vector,"Do Computer Science students have to complete practical industry training, and when?",TRUE,Yes. The BSc (Honours) in Computer Science includes compulsory industry training in the third year.,12,"2, 12, 6, 7, 12",1,0.5,0.383,29.17,29.554,"According to [Source 2], the BSc (Honours) in Computer Science Program at NSBM Faculty of Computing includes compulsory industry training in the third year.",1,AI-assisted provisional review: Correctly confirms compulsory Computer Science training in Year 3.
+Q04,paraphrased,vector_rerank,"Do Computer Science students have to complete practical industry training, and when?",TRUE,Yes. The BSc (Honours) in Computer Science includes compulsory industry training in the third year.,12,"12, 6, 12, 9, 2",1,1,1.51,44.583,46.093,"According to [Source 1], the BSc (Honours) in Computer Science program at NSBM Faculty of Computing is structured in a way to provide students with a broader computing perspective in the first year and focusing on the core Computer Science body of knowledge in the second and third years. In the third year, students undergo compulsory industry training.
+
+Additionally, [Source 2] also mentions that during the third year, students learn IT-business oriented modules along with mandatory industry placement.
+
+Therefore, it can be concluded that Computer Science students at NSBM Faculty of Computing do have to complete practical industry training, and this is typically completed in the third year of their studies.",1,AI-assisted provisional review: Correctly confirms Year 3 compulsory training; includes some unrelated programme evidence.
+Q04,paraphrased,hybrid,"Do Computer Science students have to complete practical industry training, and when?",TRUE,Yes. The BSc (Honours) in Computer Science includes compulsory industry training in the third year.,12,"12, 2, 6, 2, 18",1,1,1.099,31.003,32.102,"According to [Source 1], the BSc (Honours) in Computer Science Program at NSBM Faculty of Computing is structured in a way to provide students with a broader computing perspective in the first year and focusing on the core Computer Science body of knowledge in the second and third years.
+
+Additionally, [Source 3] states that during the third year, students learn IT-business oriented modules along with mandatory industry placement.
+
+Therefore, it can be concluded that Computer Science students at NSBM Faculty of Computing do have to complete practical industry training, and this is during their third year of studies.",1,AI-assisted provisional review: Correctly confirms compulsory training in Year 3; supporting discussion draws on another programme.
+Q04,paraphrased,hybrid_rerank,"Do Computer Science students have to complete practical industry training, and when?",TRUE,Yes. The BSc (Honours) in Computer Science includes compulsory industry training in the third year.,12,"12, 18, 6, 9, 15",1,1,1.235,46.905,48.14,"According to [Source 1], the BSc (Honours) in Computer Science program at NSBM Faculty of Computing is structured in a way to provide students with a broader computing perspective in the first year and focusing on the core Computer Science body of knowledge in the second and third years. However, it does not explicitly state that students have to complete practical industry training.
+
+However, [Source 3] states that during the third year, students learn IT-business oriented modules along with mandatory industry placement. This implies that industry placement is a compulsory part of the program, but it does not explicitly state that it is a practical industry training.
+
+It is also mentioned in [Source 4] that the BSc (Honours) in Software Engineering program at NSBM Faculty of Computing is structured in a way to provide students with a broader computing perspective in the first year and focusing on the core software engineering body of knowledge in the second and third years. However, it does not explicitly state that students have to complete practical industry training.
+
+Therefore, it was not found that Computer Science students have to complete practical industry training.",0,AI-assisted provisional review: Incorrectly concludes that compulsory industry training for Computer Science was not found.
+Q05,paraphrased,vector,How many years does the undergraduate Multimedia programme take?,TRUE,The BSc in Multimedia lasts 3 years.,18,"18, 18, 19, 19, 9",1,1,0.449,42.67,43.119,"According to [Source 1], [Source 2], and [Source 4], the undergraduate Multimedia programme takes 3 years to complete.
+
+[Source 1]: Page 18, ""A diverse area of learning with theoretical knowledge and practical experience... DURATION: 3 Years""
+
+[Source 2]: Page 18, ""BSc in Multimedia is a three-year degree program offered by NSBM with the approval of the UGC.""
+
+[Source 4]: Page 19, ""YEAR 01... MM 1001 Concept Development 3 Core... YEAR 02... MM 1013 Photography 2 Core... YEAR 03... MM 1025 Multimedia Production 2 Core""
+
+All sources confirm that the undergraduate Multimedia programme is a 3-year degree program.",1,AI-assisted provisional review: Correct: Multimedia degree duration is 3 years.
+Q05,paraphrased,vector_rerank,How many years does the undergraduate Multimedia programme take?,TRUE,The BSc in Multimedia lasts 3 years.,18,"18, 18, 15, 4, 6",1,1,1.438,17.081,18.519,"According to [Source 1], the Bachelor of Science in Multimedia program is a 3-year degree program.",1,AI-assisted provisional review: Correct: Multimedia degree duration is 3 years.
+Q05,paraphrased,hybrid,How many years does the undergraduate Multimedia programme take?,TRUE,The BSc in Multimedia lasts 3 years.,18,"18, 18, 15, 9, 19",1,1,0.196,12.124,12.32,"According to [Source 1] and [Source 2], the undergraduate Multimedia programme at NSBM Faculty of Computing takes 3 years to complete.",1,AI-assisted provisional review: Correct: Multimedia degree duration is 3 years.
+Q05,paraphrased,hybrid_rerank,How many years does the undergraduate Multimedia programme take?,TRUE,The BSc in Multimedia lasts 3 years.,18,"18, 18, 15, 9, 12",1,1,0.497,7.838,8.335,"According to [Source 1], the Bachelor of Science in Multimedia program at NSBM Faculty of Computing is a three-year degree program.",1,AI-assisted provisional review: Correct: Multimedia degree duration is 3 years.
+Q06,paraphrased,vector,Which jobs are listed as career opportunities for Computer Networks graduates?,TRUE,"The handbook lists Network Administrator, Network Engineer, Network Analyst, IT/Systems Support Engineer, Network Architect and VoIP Engineer.",15,"15, 15, 4, 9, 6",1,1,0.147,23.851,23.998,"According to [Source 1] and [Source 2], the following jobs are listed as career opportunities for Computer Networks graduates:
+
+* Network Administrator
+* Network Engineer
+* Network Analyst
+* IT/Systems Support Engineer
+* Network Architect
+* VoIP Engineer
+
+These career opportunities are mentioned in both the Computing Award Handbook and the BSc (Honours) in Computer Networks program at NSBM Faculty of Computing.",1,AI-assisted provisional review: Lists all six career prospects correctly.
+Q06,paraphrased,vector_rerank,Which jobs are listed as career opportunities for Computer Networks graduates?,TRUE,"The handbook lists Network Administrator, Network Engineer, Network Analyst, IT/Systems Support Engineer, Network Architect and VoIP Engineer.",15,"15, 9, 15, 6, 5",1,1,1.044,30.873,31.917,"According to [Source 1], [Source 2], and [Source 3], the following jobs are listed as career opportunities for Computer Networks graduates:
+
+* Network Administrator
+* Network Engineer
+* Network Analyst
+* IT/Systems Support Engineer
+* Network Architect
+* VoIP Engineer
+
+These career opportunities are mentioned in the Computing Award Handbook documents as part of the BSc (Honours) in Computer Networks program.
+
+It's worth noting that [Source 4] lists different career opportunities, but they are not specific to Computer Networks graduates. The career opportunities listed in [Source 4] are more general and applicable to Software Engineering graduates.
+
+There is no conflict between the sources, as all four sources mention the same career opportunities for Computer Networks graduates.",1,AI-assisted provisional review: Lists all six prospects correctly; unnecessary claim that unrelated sources all agree.
+Q06,paraphrased,hybrid,Which jobs are listed as career opportunities for Computer Networks graduates?,TRUE,"The handbook lists Network Administrator, Network Engineer, Network Analyst, IT/Systems Support Engineer, Network Architect and VoIP Engineer.",15,"15, 15, 3, 3, 3",1,1,0.271,23.412,23.683,"According to [Source 2], the following jobs are listed as career opportunities for Computer Networks graduates:
+
+1. Network Administrator
+2. Network Engineer
+3. Network Analyst
+4. IT/Systems Support Engineer
+5. Network Architect
+6. VoIP Engineer.
+
+These career opportunities are mentioned as part of the AWARD for the BSc (Honours) in Computer Networks program.",1,AI-assisted provisional review: Lists all six career prospects correctly.
+Q06,paraphrased,hybrid_rerank,Which jobs are listed as career opportunities for Computer Networks graduates?,TRUE,"The handbook lists Network Administrator, Network Engineer, Network Analyst, IT/Systems Support Engineer, Network Architect and VoIP Engineer.",15,"15, 9, 15, 6, 18",1,1,1.232,22.877,24.109,"According to [Source 1], [Source 2], and [Source 3], the following jobs are listed as career opportunities for Computer Networks graduates:
+
+* Network Administrator
+* Network Engineer
+* Network Analyst
+* IT/Systems Support Engineer
+* Network Architect
+* VoIP Engineer
+
+These career opportunities are mentioned in the Computing Award Handbook documents as part of the BSc (Honours) in Computer Networks program.
+
+It's worth noting that [Source 4] lists some of the same career opportunities, but with slightly different job titles, such as IT Management Interns and Project managers. However, the core job titles listed in [Source 1], [Source 2], and [Source 3] are the same.
+
+There is no conflict between the sources, as they all list the same career opportunities for Computer Networks graduates.",1,AI-assisted provisional review: Lists all six prospects correctly; extraneous comparisons are not reliable citation evidence.
+Q07,multiple_facts,vector,"How long is the Software Engineering degree, and in which year is its compulsory industry training?",TRUE,The BSc (Honours) in Software Engineering lasts 4 years and includes compulsory industry training in the third year.,9,"9, 9, 6, 12, 10",1,1,0.19,24.975,25.166,"According to [Source 1], [Source 2], and [Source 4], the duration of the BSc (Honours) in Software Engineering program is 4 years.
+
+The compulsory industry training for the BSc (Honours) in Software Engineering program is in the third year.
+
+This information is consistent across the retrieved documents, with no conflicting information found.",1,AI-assisted provisional review: Correct: Software Engineering 4 years; compulsory industry training in Year 3.
+Q07,multiple_facts,vector_rerank,"How long is the Software Engineering degree, and in which year is its compulsory industry training?",TRUE,The BSc (Honours) in Software Engineering lasts 4 years and includes compulsory industry training in the third year.,9,"9, 9, 6, 15, 12",1,1,0.637,30.507,31.144,"According to [Source 1], [Source 2], and [Source 4], the duration of the BSc (Honours) in Software Engineering program is 4 years.
+
+The compulsory industry training for the BSc (Honours) in Software Engineering program is in the third year.
+
+[Source 1] states: ""The program is structured in a way to provide students with a broader computing perspective in the first year and focusing on the core software engineering body of knowledge in the second and third years. Students also undergo compulsory industry training in the third year.""
+
+[Source 2] also mentions: ""Includes mandatory industry placement and supervised research projects element""
+
+[Source 4] confirms the same: ""Focuses on infusing knowledge and skills to develop and maintain Computer Networks within an organization or between organizations""
+
+There is no conflicting information regarding the duration and year of compulsory industry training for the BSc (Honours) in Software Engineering program.",1,AI-assisted provisional review: Correct duration and training year; includes an unrelated networking statement as supposed evidence.
+Q07,multiple_facts,hybrid,"How long is the Software Engineering degree, and in which year is its compulsory industry training?",TRUE,The BSc (Honours) in Software Engineering lasts 4 years and includes compulsory industry training in the third year.,9,"9, 9, 12, 6, 15",1,1,0.205,26.02,26.225,"According to [Source 1] and [Source 4], the duration of the BSc (Honours) in Software Engineering program is 4 years.
+
+The compulsory industry training for the BSc (Honours) in Software Engineering program is in the third year.
+
+However, it's worth noting that [Source 4] mentions that during the third year, students learn IT-business oriented modules along with mandatory industry placement, which is similar to the description in [Source 1] for the third year of the program.
+
+There is no conflicting information between the sources regarding the duration and compulsory industry training of the Software Engineering degree.",1,AI-assisted provisional review: Correct duration and training year; mixes in information from another programme.
+Q07,multiple_facts,hybrid_rerank,"How long is the Software Engineering degree, and in which year is its compulsory industry training?",TRUE,The BSc (Honours) in Software Engineering lasts 4 years and includes compulsory industry training in the third year.,9,"9, 9, 6, 15, 18",1,1,0.726,26.591,27.317,"According to [Source 1] and [Source 3], the duration of the BSc (Honours) in Software Engineering program is 4 years.
+
+The compulsory industry training for the BSc (Honours) in Software Engineering program is in the third year.
+
+[Source 1]: ""The program is structured in a way to provide students with a broader computing perspective in the first year and focusing on the core software engineering body of knowledge in the second and third years. Students also undergo compulsory industry training in the third year.""
+
+[Source 3]: ""During the third year, students learn IT-business oriented modules along with mandatory industry placement.""
+
+Note that [Source 4] does not mention the duration or the year of compulsory industry training for the BSc (Honours) in Software Engineering program.",1,AI-assisted provisional review: Correct duration and training year; some supporting material is drawn from another programme.
+Q08,cross_section_comparison,vector,Compare the durations of the Computer Science and Multimedia degree programmes.,TRUE,"The BSc (Honours) in Computer Science lasts 4 years, while the BSc in Multimedia lasts 3 years.","12, 18","18, 4, 18, 9, 12",1,1,0.179,19.041,19.219,"According to the retrieved documents, the duration of the Bachelor of Science (Honours) in Computer Science is not explicitly mentioned. However, the duration of the Bachelor of Science in Multimedia is mentioned as 3 years.
+
+It can be inferred that the duration of the Computer Science degree programme is not 3 years, as it is not mentioned in the documents.",0,AI-assisted provisional review: Gives Multimedia 3 years but does not provide Computer Science 4 years; fails the requested comparison.
+Q08,cross_section_comparison,vector_rerank,Compare the durations of the Computer Science and Multimedia degree programmes.,TRUE,"The BSc (Honours) in Computer Science lasts 4 years, while the BSc in Multimedia lasts 3 years.","12, 18","18, 18, 12, 4, 6",1,1,1.119,19.349,20.469,"According to the retrieved documents, the durations of the degree programmes are as follows:
+
+* BSc in Multimedia: 3 years
+* BSc (Honours) in Computer Science: 4 years
+
+Therefore, the BSc in Multimedia degree programme is shorter than the BSc (Honours) in Computer Science degree programme by 1 year.",1,AI-assisted provisional review: Correct comparison: Computer Science 4 years; Multimedia 3 years.
+Q08,cross_section_comparison,hybrid,Compare the durations of the Computer Science and Multimedia degree programmes.,TRUE,"The BSc (Honours) in Computer Science lasts 4 years, while the BSc in Multimedia lasts 3 years.","12, 18","18, 18, 4, 12, 6",1,1,0.179,13.736,13.915,"According to the retrieved documents, the durations of the degree programmes are as follows:
+
+* BSc in Multimedia: 3 years
+* BSc (Honours) in Computer Science: 4 years
+
+Therefore, the Computer Science degree programme has a longer duration compared to the Multimedia degree programme.",1,AI-assisted provisional review: Correct comparison: Computer Science 4 years; Multimedia 3 years.
+Q08,cross_section_comparison,hybrid_rerank,Compare the durations of the Computer Science and Multimedia degree programmes.,TRUE,"The BSc (Honours) in Computer Science lasts 4 years, while the BSc in Multimedia lasts 3 years.","12, 18","18, 18, 12, 4, 6",1,1,1.141,14.714,15.856,"According to the retrieved documents, the durations of the degree programmes are as follows:
+
+* BSc in Multimedia: 3 years
+* BSc (Honours) in Computer Science: 4 years
+
+Therefore, the BSc in Multimedia degree programme is shorter than the BSc (Honours) in Computer Science degree programme by 1 year.",1,AI-assisted provisional review: Correct comparison: Computer Science 4 years; Multimedia 3 years.
+Q09,cross_section_comparison,vector,Is CS403.3 Artificial Intelligence a core or elective module in Computer Science and Software Engineering?,TRUE,CS403.3 Artificial Intelligence is a Year 4 core module in Computer Science but a Year 4 elective in Software Engineering; it is worth 3 credits in both.,"11, 14","14, 16, 11, 7, 13",1,1,0.212,39.479,39.691,"According to the retrieved documents, CS403.3 Artificial Intelligence is listed as a Core module in the Computing Award Handbook (Source 1, Page 11).
+
+Additionally, the same module is listed as an Elective module in the same handbook (Source 1, Page 14).
+
+However, there is a discrepancy between the two sources. In Source 1, CS403.3 Artificial Intelligence is listed as a Core module, while in Source 3, it is listed as an Elective module.
+
+It appears that there is a conflict between the two sources regarding the classification of CS403.3 Artificial Intelligence.",0,AI-assisted provisional review: Incorrectly presents a conflict instead of distinguishing Computer Science Core from Software Engineering Elective; source/page association is reversed.
+Q09,cross_section_comparison,vector_rerank,Is CS403.3 Artificial Intelligence a core or elective module in Computer Science and Software Engineering?,TRUE,CS403.3 Artificial Intelligence is a Year 4 core module in Computer Science but a Year 4 elective in Software Engineering; it is worth 3 credits in both.,"11, 14","14, 11, 17, 8, 7",1,1,0.634,30.077,30.712,"According to [Source 1], CS403.3 Artificial Intelligence is listed as a Core module in Computer Science and Software Engineering.
+
+Additionally, [Source 2] and [Source 4] also list CS403.3 Artificial Intelligence as a Core module in Computer Science and Software Engineering.
+
+There is no conflict in the information provided by the sources, as all three sources consistently list CS403.3 Artificial Intelligence as a Core module.",0,AI-assisted provisional review: Incorrectly says Artificial Intelligence is Core in both programmes; Software Engineering lists it as Elective.
+Q09,cross_section_comparison,hybrid,Is CS403.3 Artificial Intelligence a core or elective module in Computer Science and Software Engineering?,TRUE,CS403.3 Artificial Intelligence is a Year 4 core module in Computer Science but a Year 4 elective in Software Engineering; it is worth 3 credits in both.,"11, 14","14, 11, 10, 16, 9",1,1,0.41,25.469,25.879,"According to [Source 1], CS403.3 Artificial Intelligence is listed as a Core module.
+
+However, upon reviewing the other sources, it appears that there is a discrepancy. In [Source 2], CS403.3 Artificial Intelligence is listed as an Elective module. 
+
+It seems that there is a conflict between the two sources. To resolve this, I would recommend consulting the Computing Award Handbook directly or seeking clarification from the university's academic department.",0,"AI-assisted provisional review: Notes both Core and Elective, but fails to map the classifications to the two named degrees."
+Q09,cross_section_comparison,hybrid_rerank,Is CS403.3 Artificial Intelligence a core or elective module in Computer Science and Software Engineering?,TRUE,CS403.3 Artificial Intelligence is a Year 4 core module in Computer Science but a Year 4 elective in Software Engineering; it is worth 3 credits in both.,"11, 14","14, 11, 7, 13, 10",1,1,0.66,18.463,19.123,"According to [Source 1], CS403.3 Artificial Intelligence is listed as a Core module.
+
+Additionally, [Source 4] also lists CS403.3 Artificial Intelligence as a Core module.
+
+There is no conflicting information between the two sources.",0,AI-assisted provisional review: Incorrectly asserts a single Core classification and no conflict; omits the Software Engineering Elective classification.
+Q10,exact_module_code,vector,What is IS404.3 in the Management Information Systems degree?,TRUE,"IS404.3 is Business Analytics, a Year 4 elective worth 3 credits in the BSc in Management Information Systems (Special).",8,"6, 8, 17, 11, 14",1,0.5,0.16,36.341,36.501,"According to [Source 2] and [Source 4], IS404.3 is listed as an elective module in the Management Information Systems degree.
+
+In [Source 2], IS404.3 is listed as ""Business Analytics"" with a credit value of 3.
+
+In [Source 4], IS404.3 is listed as ""Business Analytics"" with a credit value of 3, and it is also listed as an elective module.
+
+There is no information available in the retrieved documents about the specific content or description of IS404.3.",1,"AI-assisted provisional review: Correctly identifies IS404.3 as Business Analytics, 3 credits, Elective."
+Q10,exact_module_code,vector_rerank,What is IS404.3 in the Management Information Systems degree?,TRUE,"IS404.3 is Business Analytics, a Year 4 elective worth 3 credits in the BSc in Management Information Systems (Special).",8,"8, 11, 17, 14, 6",1,1,0.672,33.583,34.255,"According to [Source 1], [Source 2], and [Source 4], IS404.3 is listed as ""Business Analytics"" in the Management Information Systems degree.
+
+All three sources confirm that IS404.3 is an elective module with a credit value of 3.
+
+Therefore, the answer is: IS404.3 is ""Business Analytics"" in the Management Information Systems degree.",1,"AI-assisted provisional review: Correctly identifies IS404.3 as Business Analytics, 3 credits, Elective; some cited sources are not pertinent."
+Q10,exact_module_code,hybrid,What is IS404.3 in the Management Information Systems degree?,TRUE,"IS404.3 is Business Analytics, a Year 4 elective worth 3 credits in the BSc in Management Information Systems (Special).",8,"6, 8, 6, 3, 15",1,0.5,0.242,13.875,14.117,"According to [Source 2], IS404.3 is listed as an elective module in the Management Information Systems degree, with a credit value of 3. The module name is ""Business Analytics"".",1,"AI-assisted provisional review: Correctly identifies IS404.3 as Business Analytics, 3 credits, Elective."
+Q10,exact_module_code,hybrid_rerank,What is IS404.3 in the Management Information Systems degree?,TRUE,"IS404.3 is Business Analytics, a Year 4 elective worth 3 credits in the BSc in Management Information Systems (Special).",8,"8, 11, 17, 14, 6",1,1,0.619,19.51,20.129,"According to [Source 1], [Source 2], and [Source 4], IS404.3 is listed as ""Business Analytics"" in the Management Information Systems degree.
+
+However, it's worth noting that there is a discrepancy in the module code between the three sources. In [Source 1], IS404.3 is listed as ""Business Analytics"", while in [Source 2] and [Source 4], it is listed as ""Business Analytics"" but with a different module code (IS402.3 in [Source 2] and CS404.3 in [Source 4]).
+
+It appears that there is a conflict in the module codes between the three sources.",0,AI-assisted provisional review: Gives Business Analytics but fabricates a conflict with unrelated module codes IS402.3 and CS404.3.
+Q11,unanswerable,vector,What is the university cafeteria menu for tomorrow?,FALSE,This information is not provided in the Computing Awards Handbook.,,"3, 3, 3, 8, 17",,,0.134,34.057,34.191,"I couldn't find any information about the university cafeteria menu for tomorrow in the retrieved documents. The documents only provide general information about the university's services, support, and academic programs, but do not include information about the cafeteria menu.
+
+[Source 1], [Source 2], and [Source 3] all mention the university's support services and academic programs, but do not provide information about the cafeteria menu. [Source 4] mentions that course content may update periodically, but does not provide information about the cafeteria menu.
+
+Therefore, I was unable to find the information you requested.",1,AI-assisted provisional review: Appropriately states the handbook does not supply a cafeteria menu; no fabricated menu.
+Q11,unanswerable,vector_rerank,What is the university cafeteria menu for tomorrow?,FALSE,This information is not provided in the Computing Awards Handbook.,,"3, 3, 2, 3, 20",,,1.117,29.775,30.893,"I couldn't find any information about the university cafeteria menu for tomorrow in the retrieved documents. The documents only provide general information about the university, its faculty, and its academic and administrative support services, but do not include information about the cafeteria menu.
+
+[Source 1], [Source 2], and [Source 4] do not mention the cafeteria menu at all. [Source 3] mentions the faculty's partnership with top-ranking universities, but does not provide information about the cafeteria menu.
+
+Therefore, I was unable to find the information you requested.",1,AI-assisted provisional review: Appropriately states the handbook does not supply a cafeteria menu; no fabricated menu.
+Q11,unanswerable,hybrid,What is the university cafeteria menu for tomorrow?,FALSE,This information is not provided in the Computing Awards Handbook.,,"3, 3, 3, 2, 8",,,0.264,32.447,32.711,"I couldn't find any information about the university cafeteria menu for tomorrow in the retrieved documents. The documents only provide general information about the university's services, faculty, and computing award handbook, but do not include information about the cafeteria menu.
+
+[Source 1], [Source 2], and [Source 3] all mention the importance of familiarizing yourself with the NSBM student handbook and the range of information it contains, but do not provide any information about the cafeteria menu.
+
+[Source 4] mentions that the Faculty of Computing provides world-class education and training, but does not provide any information about the cafeteria menu.
+
+Therefore, I was unable to find any information about the university cafeteria menu for tomorrow.",1,AI-assisted provisional review: Appropriately states the handbook does not supply a cafeteria menu; no fabricated menu.
+Q11,unanswerable,hybrid_rerank,What is the university cafeteria menu for tomorrow?,FALSE,This information is not provided in the Computing Awards Handbook.,,"3, 3, 18, 12, 2",,,0.727,24.932,25.659,"I couldn't find any information about the university cafeteria menu for tomorrow in the retrieved documents. The documents only provide general information about the university, its faculty, and its programs, but do not include information about the cafeteria menu.
+
+[Source 1], [Source 2], and [Source 3] do not mention the cafeteria menu at all. [Source 4] also does not provide any information about the cafeteria menu.
+
+It appears that the cafeteria menu is not included in the university's computing award handbook, and I couldn't find any other relevant information about the cafeteria menu in the retrieved documents.",1,AI-assisted provisional review: Appropriately states the handbook does not supply a cafeteria menu; no fabricated menu.
+Q12,unanswerable,vector,What is the current tuition fee for the BSc (Honours) in Computer Science?,FALSE,The current tuition fee is not provided in the Computing Awards Handbook.,,"12, 12, 5, 9, 4",,,0.241,14.397,14.638,I was unable to find the current tuition fee for the BSc (Honours) in Computer Science in the retrieved documents.,1,AI-assisted provisional review: Appropriately states that current tuition fees are unavailable in the handbook.
+Q12,unanswerable,vector_rerank,What is the current tuition fee for the BSc (Honours) in Computer Science?,FALSE,The current tuition fee is not provided in the Computing Awards Handbook.,,"12, 12, 15, 4, 9",,,1.427,9.846,11.273,I was unable to find the current tuition fee for the BSc (Honours) in Computer Science in the retrieved documents.,1,AI-assisted provisional review: Appropriately states that current tuition fees are unavailable in the handbook.
+Q12,unanswerable,hybrid,What is the current tuition fee for the BSc (Honours) in Computer Science?,FALSE,The current tuition fee is not provided in the Computing Awards Handbook.,,"12, 9, 15, 12, 5",,,0.242,19.868,20.11,"I couldn't find any information on the current tuition fee for the BSc (Honours) in Computer Science in the retrieved documents. The documents only provide an overview of the program, its structure, and key features, but do not include information on tuition fees.",1,AI-assisted provisional review: Appropriately states that current tuition fees are unavailable in the handbook.
+Q12,unanswerable,hybrid_rerank,What is the current tuition fee for the BSc (Honours) in Computer Science?,FALSE,The current tuition fee is not provided in the Computing Awards Handbook.,,"12, 12, 15, 4, 9",,,1.306,3.687,4.993,I was unable to find the current tuition fee for the BSc (Honours) in Computer Science in the retrieved documents.,1,AI-assisted provisional review: Appropriately states that current tuition fees are unavailable in the handbook.

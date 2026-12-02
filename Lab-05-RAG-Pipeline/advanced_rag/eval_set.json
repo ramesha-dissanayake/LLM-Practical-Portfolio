@@ -1,0 +1,101 @@
+{
+  "source_document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+  "tests": [
+    {
+      "id": "Q01",
+      "category": "exact_module_code",
+      "question": "What is CS302.3 in the Computer Science degree?",
+      "reference_answer": "CS302.3 is Cryptography, a Year 3 elective worth 3 credits in the BSc (Honours) in Computer Science.",
+      "relevant_pages": [13],
+      "answerable": true
+    },
+    {
+      "id": "Q02",
+      "category": "exact_module_code",
+      "question": "What is CN204.3 in the Computer Networks degree?",
+      "reference_answer": "CN204.3 is Network Security, a Year 2 core module worth 3 credits in the BSc (Honours) in Computer Networks.",
+      "relevant_pages": [16],
+      "answerable": true
+    },
+    {
+      "id": "Q03",
+      "category": "exact_module_code",
+      "question": "What is MM 1029 in the Multimedia degree?",
+      "reference_answer": "MM 1029 is Dissertation, a Year 3 core module worth 5 credits in the BSc in Multimedia.",
+      "relevant_pages": [19],
+      "answerable": true
+    },
+    {
+      "id": "Q04",
+      "category": "paraphrased",
+      "question": "Do Computer Science students have to complete practical industry training, and when?",
+      "reference_answer": "Yes. The BSc (Honours) in Computer Science includes compulsory industry training in the third year.",
+      "relevant_pages": [12],
+      "answerable": true
+    },
+    {
+      "id": "Q05",
+      "category": "paraphrased",
+      "question": "How many years does the undergraduate Multimedia programme take?",
+      "reference_answer": "The BSc in Multimedia lasts 3 years.",
+      "relevant_pages": [18],
+      "answerable": true
+    },
+    {
+      "id": "Q06",
+      "category": "paraphrased",
+      "question": "Which jobs are listed as career opportunities for Computer Networks graduates?",
+      "reference_answer": "The handbook lists Network Administrator, Network Engineer, Network Analyst, IT/Systems Support Engineer, Network Architect and VoIP Engineer.",
+      "relevant_pages": [15],
+      "answerable": true
+    },
+    {
+      "id": "Q07",
+      "category": "multiple_facts",
+      "question": "How long is the Software Engineering degree, and in which year is its compulsory industry training?",
+      "reference_answer": "The BSc (Honours) in Software Engineering lasts 4 years and includes compulsory industry training in the third year.",
+      "relevant_pages": [9],
+      "answerable": true
+    },
+    {
+      "id": "Q08",
+      "category": "cross_section_comparison",
+      "question": "Compare the durations of the Computer Science and Multimedia degree programmes.",
+      "reference_answer": "The BSc (Honours) in Computer Science lasts 4 years, while the BSc in Multimedia lasts 3 years.",
+      "relevant_pages": [12, 18],
+      "answerable": true
+    },
+    {
+      "id": "Q09",
+      "category": "cross_section_comparison",
+      "question": "Is CS403.3 Artificial Intelligence a core or elective module in Computer Science and Software Engineering?",
+      "reference_answer": "CS403.3 Artificial Intelligence is a Year 4 core module in Computer Science but a Year 4 elective in Software Engineering; it is worth 3 credits in both.",
+      "relevant_pages": [11, 14],
+      "answerable": true
+    },
+    {
+      "id": "Q10",
+      "category": "exact_module_code",
+      "question": "What is IS404.3 in the Management Information Systems degree?",
+      "reference_answer": "IS404.3 is Business Analytics, a Year 4 elective worth 3 credits in the BSc in Management Information Systems (Special).",
+      "relevant_pages": [8],
+      "answerable": true
+    },
+    {
+      "id": "Q11",
+      "category": "unanswerable",
+      "question": "What is the university cafeteria menu for tomorrow?",
+      "reference_answer": "This information is not provided in the Computing Awards Handbook.",
+      "relevant_pages": [],
+      "answerable": false
+    },
+    {
+      "id": "Q12",
+      "category": "unanswerable",
+      "question": "What is the current tuition fee for the BSc (Honours) in Computer Science?",
+      "reference_answer": "The current tuition fee is not provided in the Computing Awards Handbook.",
+      "relevant_pages": [],
+      "answerable": false
+    }
+  ]
+}
