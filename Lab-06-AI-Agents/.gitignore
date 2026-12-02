@@ -1,0 +1,8 @@
+
+agents_env/
+credentials.json
+token.json
+student_memory.db
+chroma_db/
+__pycache__/
+.env
