@@ -64,7 +64,7 @@ The evaluation used **12 questions** (10 answerable, 2 unanswerable) across all 
 | Hybrid | 1.000 | 0.833 | **83.3%** |
 | Hybrid + Reranking | 1.000 | **1.000** | 66.7% |
 
-*Answer accuracy is based on **provisional AI-assisted review** of the 48 saved answers and has not been independently human-verified.* **Recall@5** checks relevant pages within five retrieved chunks; **MRR@5** rewards placing relevant evidence earlier. 
+*Answer accuracy is based on **provisional AI-assisted review** of the 48 saved answers.* **Recall@5** checks relevant pages within five retrieved chunks; **MRR@5** rewards placing relevant evidence earlier. 
 
 ![MRR comparison](advanced_rag/results/rag_mrr_comparison.png)
 
